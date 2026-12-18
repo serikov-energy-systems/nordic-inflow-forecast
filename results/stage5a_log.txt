@@ -1,0 +1,4 @@
+1169 {'temperature_2m_mean': 0.0, 'precipitation_sum': 0.0, 'wind_speed_10m_mean': 0.0, 'relative_humidity_2m_mean': 0.0, 'shortwave_radiation_sum': 0.0} 4053
+1537 {'temperature_2m_mean': 0.0, 'precipitation_sum': 0.0, 'wind_speed_10m_mean': 0.0, 'relative_humidity_2m_mean': 0.0, 'shortwave_radiation_sum': 0.0} 4053
+591 {'temperature_2m_mean': 0.0, 'precipitation_sum': 0.0, 'wind_speed_10m_mean': 0.0, 'relative_humidity_2m_mean': 0.0, 'shortwave_radiation_sum': 0.0} 4053
+1123 {'temperature_2m_mean': 0.0, 'precipitation_sum': 0.0, 'wind_speed_10m_mean': 0.0, 'relative_humidity_2m_mean': 0.0, 'shortwave_radiation_sum': 0.0} 4053
