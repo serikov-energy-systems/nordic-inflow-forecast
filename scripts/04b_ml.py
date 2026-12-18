@@ -4,14 +4,9 @@ import numpy as np, pandas as pd, xarray as xr, torch
 from sklearn.ensemble import HistGradientBoostingRegressor
 from hydro import nse, kge
 from evalu import lead_arrays, persistence, week_bootstrap_diff
+from features import feats
 H = 7; torch.set_num_threads(4)
 def ix(dates, a): return int(np.searchsorted(dates, np.datetime64(a)))
-def feats(i, o, T, Pr, swe, doy, base, free):
-    """Features at issue day i; only data up to day i plus the weather of the forecast window (perfect weather, as in stage 3)."""
-    lq = np.log(np.maximum(o, 0.01)); f = [lq[i], lq[i - 1], lq[i - 2], lq[i - 6], lq[i] - lq[i - 3], swe[i], swe[i] - swe[i - 7],
-         T[i - 2:i + 1].mean(), T[i - 6:i + 1].mean(), T[i - 29:i + 1].mean(), Pr[i - 2:i + 1].sum(), Pr[i - 6:i + 1].sum(), Pr[i - 29:i + 1].sum(),
-         np.sin(2 * np.pi * doy[i] / 365.25), np.cos(2 * np.pi * doy[i] / 365.25), np.log(np.maximum(free, 0.01))]
-    return np.array(f)
 res = {}; log = {}
 for sid in [1169, 1537, 591, 1123]:
     t_s = time.time(); z = np.load(f"results/fc_full_{sid}.npz"); ds = xr.open_dataset(f"data/basin_{sid}.nc")
