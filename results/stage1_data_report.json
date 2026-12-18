@@ -1,0 +1,67 @@
+{
+ "1169": {
+  "name": "Ljusnedal",
+  "area_km2": 340.3,
+  "elev": 587.0,
+  "n": 12784,
+  "q_missing_pct": 0.0,
+  "q_missing_pct_1992_2025": 0.0,
+  "weather_missing_pct": 0.0,
+  "q_first": "1991-01-01",
+  "q_mean": 6.97,
+  "spring_to_winter": 31.0,
+  "unchanged_day_share": 0.087
+ },
+ "1537": {
+  "name": "Ankarvattnet",
+  "area_km2": 428.0,
+  "elev": 455.0,
+  "n": 12784,
+  "q_missing_pct": 0.0,
+  "q_missing_pct_1992_2025": 0.0,
+  "weather_missing_pct": 0.0,
+  "q_first": "1991-01-01",
+  "q_mean": 18.72,
+  "spring_to_winter": 16.8,
+  "unchanged_day_share": 0.077
+ },
+ "1403": {
+  "name": "Karats",
+  "area_km2": 1174.0,
+  "elev": 414.0,
+  "n": 12784,
+  "q_missing_pct": 0.0,
+  "q_missing_pct_1992_2025": 0.0,
+  "weather_missing_pct": 0.0,
+  "q_first": "1991-01-01",
+  "q_mean": 21.59,
+  "spring_to_winter": 11.0,
+  "unchanged_day_share": 0.27
+ },
+ "591": {
+  "name": "Niavve",
+  "area_km2": 1717.0,
+  "elev": 313.0,
+  "n": 12784,
+  "q_missing_pct": 0.0,
+  "q_missing_pct_1992_2025": 0.0,
+  "weather_missing_pct": 0.0,
+  "q_first": "1991-01-01",
+  "q_mean": 47.22,
+  "spring_to_winter": 25.9,
+  "unchanged_day_share": 0.139
+ },
+ "1123": {
+  "name": "Ytterholmen",
+  "area_km2": 1012.0,
+  "elev": 54.0,
+  "n": 12784,
+  "q_missing_pct": 0.0,
+  "q_missing_pct_1992_2025": 0.0,
+  "weather_missing_pct": 0.0,
+  "q_first": "1991-01-01",
+  "q_mean": 12.66,
+  "spring_to_winter": 21.9,
+  "unchanged_day_share": 0.084
+ }
+}
