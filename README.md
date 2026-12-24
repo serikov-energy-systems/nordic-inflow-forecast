@@ -53,3 +53,5 @@ One weather point per catchment at the gauge, assumed zones (a poor description 
 Windows, with [pixi](https://pixi.sh): the environment, including Shyft 26.0.0.post1, is fixed in `pixi.lock`. Existing result files of stages 2-4a are skipped; delete them to recompute.
 
 `pixi run python scripts/01_data.py`, then `02_calibrate.py`, `03_assimilate.py`, `03b_eval.py`, `03c_synthetic.py`, `04a_features.py`, `04b_ml.py`, `05a_forecast_weather.py`, `05b_real_forecasts.py`, `05c_ml_real_forecasts.py`, `06_figures_summary.py`. Tests: `pixi run pytest tests` (no network).
+
+Code: MIT licence. Data keep the licences of their sources.
