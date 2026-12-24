@@ -1,4 +1,4 @@
-C:\Users\user\nordic-inflow-forecast\scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
   T, Pr = ds.temperature_2m_mean.values, ds.precipitation_sum.values; doy = pd.to_datetime(dates).dayofyear.values
 1169 done 1112
   persistence            3.83   6.04   7.36   8.35   9.13   9.74  10.25
@@ -7,7 +7,7 @@ C:\Users\user\nordic-inflow-forecast\scripts\04b_ml.py:19: Pandas4Warning: Datet
   gb_on_free             3.24   4.01   3.91   4.10   4.34   4.46   4.52
   gb_on_substitution     2.63   3.46   3.86   4.06   4.38   4.55   4.60
   lstm_mean3             2.31   3.38   3.97   4.29   4.45   4.67   4.92
-C:\Users\user\nordic-inflow-forecast\scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
   T, Pr = ds.temperature_2m_mean.values, ds.precipitation_sum.values; doy = pd.to_datetime(dates).dayofyear.values
 1537 done 1193
   persistence            4.68   8.53  11.46  13.67  15.36  16.70  17.79
@@ -16,7 +16,7 @@ C:\Users\user\nordic-inflow-forecast\scripts\04b_ml.py:19: Pandas4Warning: Datet
   gb_on_free             4.73   6.36   7.38   8.03   8.34   8.31   8.37
   gb_on_substitution     2.79   4.83   6.10   6.98   7.40   7.67   7.70
   lstm_mean3             2.48   4.40   5.68   6.46   6.98   7.60   8.34
-C:\Users\user\nordic-inflow-forecast\scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
   T, Pr = ds.temperature_2m_mean.values, ds.precipitation_sum.values; doy = pd.to_datetime(dates).dayofyear.values
 591 done 1637
   persistence           11.41  20.47  27.14  32.19  36.04  39.04  41.60
@@ -25,7 +25,7 @@ C:\Users\user\nordic-inflow-forecast\scripts\04b_ml.py:19: Pandas4Warning: Datet
   gb_on_free            10.32  15.03  17.92  19.62  20.77  21.13  21.30
   gb_on_substitution     6.83  12.15  15.02  16.63  18.60  20.21  21.16
   lstm_mean3             5.87  10.13  12.88  15.15  16.99  18.35  19.72
-C:\Users\user\nordic-inflow-forecast\scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+scripts\04b_ml.py:19: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
   T, Pr = ds.temperature_2m_mean.values, ds.precipitation_sum.values; doy = pd.to_datetime(dates).dayofyear.values
 1123 done 1699
   persistence            3.47   6.63   9.38  11.76  13.81  15.56  17.04
